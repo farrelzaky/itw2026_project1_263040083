@@ -181,3 +181,30 @@ section h2 {
   border-radius: 50%;
   border: 4px solid #F4BAA3;
 }
+
+.about-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.5rem;
+}
+
+.about-card {
+  background-color: #F4BAA3;
+  border: 1px solid #F4BAA3;
+  border-radius: 8px;
+  padding: 1.8rem;
+}
+
+.about-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: #4b5563;
+}
+
+.about-card p {
+  color: #4b5563;
+}
+
+.about-card p + p {
+  margin-top: 0.5rem;
+}
