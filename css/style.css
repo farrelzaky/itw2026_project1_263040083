@@ -1,0 +1,107 @@
+:root {
+  /* Warna Latar */
+  --surface-page: #F4F0E2;
+  --surface-secondary-hover: #A98585;
+  --bg-card: #F4F0E2;
+
+  /* Warna Teks */
+  --text-heading: #2B2B2B;
+  --text-body: #3A3A3A;
+  --text-muted: #242424;
+
+  /* Warna Aksi (Tombol) */
+  --action-primary-bg: #BA5A5A;
+  --action-primary-hover: #E08200;
+  --action-primary-text: #2B2B2B;
+  --action-secondary-border: #8C6D6D;
+
+  /* Warna Border & Aksen */
+  --border-about: #494848;
+  --border-skill: #494848;
+  --accent-color: #2B2B2B;
+
+  /* Tata Letak & Tipografi */
+  --font-main: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --radius-control: 8px;
+  --radius-md: 12px;
+  --space-gap: 1.5rem;
+  --container-padding: 8%;
+}
+
+/* DASAR */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--surface-page);
+  color: var(--text-body);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+main {
+  width: 100%;
+}
+
+/* NAVBAR */
+header {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+}
+
+.navbar {
+  background-color: #F4BAA3;
+  padding: 15px 50px;
+  border-bottom: 2px solid #141414;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar .nav-logo {
+  color: var(--text-heading);
+  font-size: 24px;
+  text-decoration: none;
+  letter-spacing: 1px;
+  font-weight: 800;
+}
+
+.navbar .nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar .nav-menu li a {
+  color: var(--text-heading);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.navbar .nav-menu li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background-color: #0f1012;
+  transition: width 0.3s;
+}
+
+.navbar .nav-menu li a:hover::after {
+  width: 100%;
+}
+
