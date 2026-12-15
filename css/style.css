@@ -74,10 +74,65 @@ header {
 }
 
 .nav-link:hover {
-  color: #212529;
+  color: #374151;
 }
 
 .menu-toggle,
 .hamburger {
   display: none;
+}
+
+/* LAYOUT UTAMA & TOMBOL */
+main {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+
+section {
+  padding: 4.5rem 0;
+}
+
+section h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.btn-primary,
+.btn-secondary,
+.btn-project,
+.btn-project-outline {
+  display: inline-block;
+  padding: 0.65rem 1.4rem;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-primary,
+.btn-project {
+  background-color: #A6C8E2;
+  color: #374151;
+  border: 1px solid #A6C8E2;
+}
+
+.btn-primary:hover,
+.btn-project:hover {
+  background-color: #F4BAA3;
+  border-color: #F4BAA3;
+}
+
+.btn-secondary,
+.btn-project-outline {
+  background-color: transparent;
+  color: #374151;
+  border: 1px solid #F4BAA3;
+}
+
+.btn-secondary:hover,
+.btn-project-outline:hover {
+  background-color: #F4BAA3;
+  color: #374151;
 }
