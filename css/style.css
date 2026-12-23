@@ -379,3 +379,117 @@ section h2 {
     grid-template-columns: 1fr;
   }
 }
+
+/* CONTACTS SECTION */
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.75rem;
+  align-items: start;
+}
+
+.contact-card,
+.contact-form {
+  background-color: #F4BAA3;
+  border: 2px solid #212529;
+  border-radius: 0px;
+  padding: 1.8rem;
+  box-shadow: 5px 5px 0px #212529;
+}
+
+.contact-card h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.75rem;
+  color: #111827;
+}
+
+.contact-card p {
+  color: #374151;
+  margin-bottom: 1.25rem;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.contact-links li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  background-color: #F4F0E2;
+  border: 1.5px solid #212529;
+  padding: 0.75rem 1rem;
+}
+
+.contact-links span:first-child {
+  font-size: 0.9rem;
+  color: #4b5563;
+}
+
+.contact-links a {
+  color: #111827;
+  text-decoration: underline;
+  word-break: break-word;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  font-family: 'Architects Daughter', sans-serif;
+  font-size: 1.05rem;
+  color: #111827;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  background-color: #F4F0E2;
+  border: 1.5px solid #212529;
+  border-radius: 0px;
+  padding: 0.7rem 0.9rem;
+  font-family: 'Patrick Hand', sans-serif;
+  font-size: 1.05rem;
+  color: #212529;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #212529;
+  outline-offset: 2px;
+}
+
+.contact-submit {
+  border-radius: 0px;
+  border: 2px solid #212529;
+  background-color: #F4F0E2;
+  color: #111827;
+  font-family: 'Architects Daughter', sans-serif;
+}
+
+.contact-submit:hover {
+  background-color: #212529;
+  color: #F4F0E2;
+}
+
+/* FOOTER */
+.site-footer {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  text-align: center;
+  border-top: 2px solid #212529;
+  color: #374151;
+}
+
+@media (max-width: 768px) {
+  .contacts-grid {
+    grid-template-columns: 1fr;
+  }
+}
