@@ -74,7 +74,7 @@ header {
 }
 
 .nav-link:hover {
-  color: #374151;
+  color: #111827;
 }
 
 .menu-toggle,
@@ -120,8 +120,8 @@ section h2 {
 
 .btn-primary:hover,
 .btn-project:hover {
-  background-color: #F4BAA3;
-  border-color: #F4BAA3;
+  background-color: #eca78c;
+  border-color: #eca78c;
 }
 
 .btn-secondary,
@@ -137,6 +137,7 @@ section h2 {
   color: #374151;
 }
 
+/* HERO SECTION */
 .Hero {
   min-height: calc(100vh - 75px);
   display: flex;
@@ -182,29 +183,102 @@ section h2 {
   border: 4px solid #F4BAA3;
 }
 
+/* ABOUT SECTION*/
+#about h2 {
+  text-align: left;
+}
+
 .about-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
   gap: 1.5rem;
+  max-width: 600px;
+  margin: 0;
 }
 
 .about-card {
+  width: 100%;
   background-color: #F4BAA3;
-  border: 1px solid #F4BAA3;
-  border-radius: 8px;
+  border: 2px solid #212529;
+  border-radius: 0px;
   padding: 1.8rem;
+  box-shadow: 5px 5px 0px #212529;
 }
 
 .about-card h3 {
   font-size: 1.4rem;
   margin-bottom: 0.75rem;
-  color: #4b5563;
+  color: #111827;
 }
 
 .about-card p {
-  color: #4b5563;
+  color: #374151;
 }
 
 .about-card p + p {
   margin-top: 0.5rem;
+}
+
+/* RESPONSIVE UNTUK LAYAR HP / TABLET */
+@media (max-width: 768px) {
+  .Hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 2rem;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-media img {
+    width: 260px;
+    height: 260px;
+  }
+
+  .about-list {
+    max-width: 100%;
+  }
+}
+
+/* SKILLS SECTION */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.skill-card {
+  background-color: #F4BAA3;
+  border: 2px solid #212529;
+  border-radius: 0px;
+  padding: 1.6rem;
+  box-shadow: 5px 5px 0px #212529;
+}
+
+.skill-card h3 {
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.skill-tags li {
+  background-color: #F4F0E2;
+  border: 1.5px solid #212529;
+  padding: 0.3rem 0.75rem;
+  font-size: 1rem;
+  color: #212529;
+}
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
 }
