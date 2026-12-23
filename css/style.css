@@ -282,3 +282,100 @@ section h2 {
     grid-template-columns: 1fr;
   }
 }
+
+/* PROJECTS SECTION */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.75rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #F4BAA3;
+  border: 2px solid #212529;
+  border-radius: 0px;
+  box-shadow: 5px 5px 0px #212529;
+  overflow: hidden;
+}
+
+.project-media {
+  border-bottom: 2px solid #212529;
+  background-color: #F4F0E2;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.project-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.5rem;
+  gap: 0.9rem;
+}
+
+.project-body h3 {
+  font-size: 1.35rem;
+  color: #111827;
+}
+
+.project-body p {
+  color: #374151;
+  font-size: 1.05rem;
+}
+
+.project-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: auto;
+}
+
+.project-stack li {
+  background-color: #F4F0E2;
+  border: 1.5px solid #212529;
+  padding: 0.2rem 0.65rem;
+  font-size: 0.95rem;
+  color: #212529;
+}
+
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+}
+
+.project-card .btn-project,
+.project-card .btn-project-outline {
+  border-radius: 0px;
+  border-color: #212529;
+}
+
+.project-card .btn-project {
+  background-color: #F4F0E2;
+  color: #111827;
+}
+
+.project-card .btn-project:hover {
+  background-color: #212529;
+  color: #F4F0E2;
+}
+
+.project-card .btn-project-outline:hover {
+  background-color: #212529;
+  color: #F4F0E2;
+}
+
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
